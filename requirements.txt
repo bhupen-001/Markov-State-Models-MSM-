@@ -1,0 +1,6 @@
+pyemma>=2.5.12
+mdtraj
+numpy
+matplotlib
+# only for examples/alanine_dipeptide:
+# mdshare

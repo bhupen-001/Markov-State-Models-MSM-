@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# MSM output and large simulation data
+msm_results/
+*.xtc
+*.dcd
+*.trr
+*.nc
+*.pyemma
+dtrajs.npz
+
+# Example data (downloaded on demand)
+examples/*/data/
+examples/*/results/
